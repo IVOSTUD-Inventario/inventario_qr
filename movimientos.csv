@@ -1,0 +1,5 @@
+Timestamp,ProductoID,Nombre,Movimiento,Usuario,Cantidad
+9/22/2025 11:06,6,Sensor Proximidad,entrada,Brandon L.,
+9/22/2025 11:07,1,Tornillo M6,salida,Brandon L.,
+9/22/2025 11:15,1,Tornillo M6,salida,Alejandro P.,10.0
+2025-09-22 11:17:23,1,Tornillo M6,salida,Brandon L.,20.0
